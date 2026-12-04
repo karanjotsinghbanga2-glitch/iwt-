@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Portal</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark px-3">
+  <a class="navbar-brand" href="#home">Student Portal</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+    data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+    aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+    <a class="nav-link text-white" href="#courses">Courses</a>
+    <a class="nav-link text-white" href="#contact">Contact</a>
+  </div>
+</nav>
+<main class="container py-4" id="home">
+  <h1>Welcome, Student</h1>
+  <div class="row g-3" id="courses">
+    <div class="col-md-6"><div class="card p-3">
+      <h2 class="h5">Web Technologies</h2><p>HTML, CSS and Bootstrap</p>
+      <a class="btn btn-primary" href="#contact">Enquire</a>
+    </div></div>
+    <div class="col-md-6"><div class="card p-3">
+      <h2 class="h5">Programming</h2><p>Learn C programming</p>
+    </div></div>
+  </div>
+  <form id="contact" class="mt-4" onsubmit="event.preventDefault();
+    document.getElementById('msg').textContent='Enquiry received (demo).';">
+    <label for="email" class="form-label">Email address</label>
+    <input id="email" type="email" class="form-control" required>
+    <button class="btn btn-success mt-2">Submit</button>
+    <p id="msg" role="status"></p>
+  </form>
+</main>
+<script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

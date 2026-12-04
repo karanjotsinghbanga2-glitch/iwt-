@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsive News Portal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;font-size:1rem}
+header{padding:2vw;background:#183153;color:white}
+.container{display:flex;gap:1rem;padding:1rem}
+article,aside{padding:1rem;background:#eef}
+article{flex:3} aside{flex:1}
+@media(max-width:768px){
+  .container{flex-direction:column}
+  header{font-size:1.2rem}
+}
+@media(max-width:480px){
+  body{font-size:.9rem}
+  header{padding:5vw}
+}
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1></header>
+<div class="container">
+  <article><h2>Latest Headlines</h2><p>News content appears here.</p></article>
+  <aside><h2>Top Stories</h2><p>More updates.</p></aside>
+</div>
+</body>
+</html>

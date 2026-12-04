@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Connect</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+<style>
+.card-img-top{height:auto} a:focus-visible{outline:3px solid orange}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark px-3">
+  <a class="navbar-brand" href="#home">Campus Connect</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+    data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+    aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+    <a class="nav-link text-white" href="#events">Events</a>
+    <a class="nav-link text-white" href="#contact">Contact</a>
+  </div>
+</nav>
+<header id="home" class="bg-primary text-white p-4 text-center">
+<h1>Campus Connect</h1><p>Explore college events and student services.</p>
+</header>
+<main class="container py-4">
+<div class="row g-3" id="events">
+  <div class="col-md-6"><article class="card h-100">
+    <img src="coding.webp" class="card-img-top" width="480" height="220"
+      alt="Coding workshop illustration">
+    <div class="card-body"><h2 class="h5">Coding Workshop</h2>
+    <a href="#contact" class="btn btn-primary">Register interest</a></div>
+  </article></div>
+  <div class="col-md-6"><article class="card h-100">
+    <img src="design.webp" class="card-img-top" width="480" height="220"
+      alt="Web design workshop illustration" loading="lazy">
+    <div class="card-body"><h2 class="h5">Web Design</h2>
+    <a href="#contact" class="btn btn-primary">Register interest</a></div>
+  </article></div>
+</div>
+<section id="contact" class="mt-4"><h2>Contact</h2>
+<p>Visit the student activities office for registration.</p></section>
+</main><footer class="bg-dark text-white text-center p-3">Campus Connect</footer>
+<script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

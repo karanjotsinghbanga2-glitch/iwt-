@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><title>Student Profile</title>
+<style>
+body{font-family:Arial;color:#333}
+h1{color:navy}                 /* Element selector */
+.card{background:#eef;padding:15px} /* Class selector */
+#student-name{color:darkgreen} /* ID selector */
+input[type="text"]{border:2px solid teal} /* Attribute selector */
+.card p{font-style:italic}     /* Combined selector */
+h1{color:purple}               /* Same specificity: later rule wins */
+</style>
+</head>
+<body>
+<div class="card">
+  <h1 id="student-name">Student Profile</h1>
+  <p>Computer Science and Engineering</p>
+  <input type="text" value="Karanjot Singh Banga">
+</div>
+</body>
+</html>

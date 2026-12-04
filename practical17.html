@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><title>CSS Effects</title>
+<style>
+body{font-family:Arial;padding:30px}
+.card{width:220px;padding:20px;background:#dceeff;transition:transform .4s}
+.card:hover{transform:scale(1.08) rotate(1deg)}
+button{padding:10px 18px;transition:background .3s}
+button:hover{background:lightgreen}
+.ball{width:50px;height:50px;border-radius:50%;background:orange;
+      animation:bounce 2s infinite alternate}
+@keyframes bounce{
+  from{transform:translateX(0)}
+  to{transform:translateX(180px)}
+}
+</style>
+</head>
+<body>
+<div class="card"><h2>Animated Card</h2><p>Move the pointer over this card.</p></div>
+<p><button type="button">Hover Button</button></p>
+<div class="ball"></div>
+</body>
