@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+.logo {
+    color: #ff6b35;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    margin: 15px;
+}
+
+.cart {
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    min-height: 550px;
+    gap: 40px;
+}
+
+.product-info {
+    max-width: 500px;
+}
+
+.tag {
+    color: #ff6b35;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.product-info h2 {
+    margin: 20px 0;
+}
+
+del {
+    color: gray;
+    font-size: 18px;
+}
+
+button {
+    padding: 14px 25px;
+    background: #ff6b35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background: #e55320;
+}
+
+.buy {
+    background: #222;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 15px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: white;
+    padding: 45px 20px;
+    gap: 25px;
+}
+
+.features p {
+    margin-top: 10px;
+    color: gray;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 7%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+}
